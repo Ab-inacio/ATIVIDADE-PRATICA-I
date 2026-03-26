@@ -168,7 +168,7 @@ class Program
             return;
         }
 
-        Console.WriteLine("===== LISTA DE EXERCÍCIOS =====");
+        Console.WriteLine("LISTA DE EXERCÍCIOS");
         for (int i = 0; i < nomes.Count; i++)
         {
             Console.WriteLine($"{nomes[i]} - {gruposMusculares[i]} - {cargas[i]} kg - {repeticoes[i]} repetições");
